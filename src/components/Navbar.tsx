@@ -1,12 +1,14 @@
 function Navbar() {
   return (
     <nav className="navbar">
-      <div className="logo">MB</div>
+      <a href="#" className="logo">MB</a>
 
       <div className="nav-links">
-        <a href="#skills">Skills</a>
+        <a href="#">Home</a>
         <a href="#projects">Projects</a>
-        <a href="#about">About</a>
+        <a href="/Maurica-Bellaphant-Resume.pdf" download>Resume</a>
+        <a href="https://github.com/Codebymaurica" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/msbellaphant" target="_blank" rel="noreferrer">LinkedIn</a>
         <a href="#contact">Contact</a>
       </div>
 

@@ -1,7 +1,10 @@
 function Footer() {
   return (
     <footer>
-      Built by Maurica Bellaphant · Software Developer with AI · 2026
+      <h3>Maurica Bellaphant</h3>
+      <p>Software Developer with AI</p>
+      <p>React • TypeScript • Node.js • PostgreSQL</p>
+      <small>© 2026</small>
     </footer>
   );
 }

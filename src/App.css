@@ -590,3 +590,117 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.skills-matrix {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.matrix-card {
+  background: #161616;
+  border: 1px solid #292929;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.matrix-card h3 {
+  color: #00bfa6;
+  margin-bottom: 15px;
+}
+
+.matrix-card ul {
+  list-style: none;
+}
+
+.matrix-card li {
+  margin-bottom: 8px;
+  color: #c7c7c7;
+}
+
+@media (max-width: 900px) {
+  .skills-matrix {
+    grid-template-columns: 1fr;
+  }
+}
+
+.featured-project {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+  align-items: center;
+  background: #161616;
+  border: 1px solid #292929;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.featured-image {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid #292929;
+}
+
+.status {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.completed {
+  background: rgba(0, 191, 166, 0.12);
+  color: #00bfa6;
+  border: 1px solid rgba(0, 191, 166, 0.3);
+}
+
+.building {
+  background: rgba(201, 168, 76, 0.14);
+  color: #c9a84c;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+}
+
+.github-box {
+  background: #161616;
+  border: 1px solid #292929;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.github-box p {
+  color: #c7c7c7;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.github-button {
+  display: inline-block;
+  background: #00bfa6;
+  color: #080808;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+footer h3 {
+  color: #00bfa6;
+  margin-bottom: 8px;
+}
+
+footer p {
+  color: #c7c7c7;
+  margin-bottom: 6px;
+}
+
+footer small {
+  color: #777;
+}
+
+@media (max-width: 900px) {
+  .featured-project {
+    grid-template-columns: 1fr;
+  }
+}

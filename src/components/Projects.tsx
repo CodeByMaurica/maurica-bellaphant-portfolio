@@ -38,6 +38,7 @@ function Projects() {
         {projects.map((project) => (
           <article className="project-card" key={project.title}>
             <p className="project-type">{project.type}</p>
+            <span className="status completed">Completed</span>
             <h3>{project.title}</h3>
             <p>{project.description}</p>
 

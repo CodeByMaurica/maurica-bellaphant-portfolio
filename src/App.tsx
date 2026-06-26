@@ -11,21 +11,49 @@ import About from "./components/About";
 import WhyHireMe from "./components/WhyHireMe";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import PortfolioStats from "./components/PortfolioStats";
+import SkillsMatrix from "./components/SkillsMatrix";
+import CurrentFocus from "./components/CurrentFocus";
+import Learning from "./components/Learning";
+import FeaturedProject from "./components/FeaturedProject";
+import GitHubSection from "./components/GitHubSection";
 
 function App() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <Metrics />
-      <TechStack />
-      <Skills />
-      <Projects />
-      <Experience />
-      <About />
-      <WhyHireMe />
-      <Contact />
-      <Footer />
+
+<Hero />
+
+<PortfolioStats />
+
+<Metrics />
+
+<TechStack />
+
+<SkillsMatrix />
+
+<Skills />
+
+<FeaturedProject />
+
+<Projects />
+
+<Experience />
+
+<About />
+
+<CurrentFocus />
+
+<Learning />
+
+<WhyHireMe />
+
+<GitHubSection />
+
+<Contact />
+
+<Footer />
     </>
   );
 }
